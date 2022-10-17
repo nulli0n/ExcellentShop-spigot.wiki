@@ -1,4 +1,28 @@
+# Virtual Shop
+* `excellentshop.virtual` - Full access to Virtual Shop module
+    * `excellentshop.virtual.mainmenu` - Access to main shop menu.
+    * `excellentshop.virtual.shop.*` - Access to all module shops.
+    * `excellentshop.virtual.cmd` - Access to all module commands.
+        * `excellentshop.virtual.cmd.open` - Access to /shop open command. 
 
+# Chest Shop
+* `excellentshop.chestshop` - Full access to Chest Shop module
+    * `excellentshop.chestshop.cmd` - Access to all module commands.
+        * `excellentshop.chestshop.cmd.list` - Access to /chestshop list command.
+        * `excellentshop.chestshop.cmd.search` - Access to /chestshop search command. 
+    * `excellentshop.chestshop.teleport` - Allows to teleport to your own shops.
+    * `excellentshop.chestshop.teleport.others` - Allows to teleport to other player shops.
+    * `excellentshop.chestshop.create` - Allows to create chest shops.
+    * `excellentshop.chestshop.remove` - Allows to remove your own shops.
+    * `excellentshop.chestshop.remove.others` - Allows to remove other player shops.
+    * `excellentshop.chestshop.type.*` - Allows to create any type shops.
+        * `excellentshop.chestshop.type.player` - Allows to create player shops.
+        * `excellentshop.chestshop.type.admin` - Allows to create admin shops.
+    * `excellentshop.chestshop.editor.type` - Allows to change shop type in editor.
+    * `excellentshop.chestshop.editor.product.currency` - Allows to change currency of a shop product.
+    * `excellentshop.chestshop.editor.product.price` - Allows all price operations of a shop product.
+        * `excellentshop.chestshop.editor.product.price.randomizer` - Allows to set up a price randomizer for a shop product.
+        * `excellentshop.chestshop.editor.product.price.negative` - Allows to set a negative price for a shop product.
 
 # Auction
 * `excellentshop.auction` - Access to all the Auction functions.
