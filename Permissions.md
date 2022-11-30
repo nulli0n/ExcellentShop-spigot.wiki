@@ -1,15 +1,27 @@
+# Plugin
+* `excellentshop.*` - Access to all the plugin functions and modules.
+    * `excellentshop.command` - Acess to all the main plugin commands.
+    * `excellentshop.command.currency` - Acess to the **/excellentshop currency** command (without sub-commands).
+        * `excellentshop.command.currency.give` - Acess to the **/excellentshop currency give**.
+        * `excellentshop.command.currency.take` - Acess to the **/excellentshop currency take**.
+        * `excellentshop.command.currency.create` - Acess to the **/excellentshop currency create**.
+    * `excellentshop.command.reload` - Acess to the **/excellentshop reload**.
+
 # Virtual Shop
-* `excellentshop.virtual` - Full access to Virtual Shop module
-    * `excellentshop.virtual.mainmenu` - Access to main shop menu.
-    * `excellentshop.virtual.shop.*` - Access to all module shops.
-    * `excellentshop.virtual.cmd` - Access to all module commands.
-        * `excellentshop.virtual.cmd.open` - Access to /shop open command. 
+* `excellentshop.virtual` - Full access to the Virtual Shop module
+    * `excellentshop.virtual.mainmenu` - Access to the Main Menu of Virtual Shop.
+    * `excellentshop.virtual.shop.*` - Access to all Virtual Shops.
+        * `excellentshop.virtual.shop.[shopId]` - Access to specified Virtual Shop.
+    * `excellentshop.virtual.command` - Access to all the Virtual Shop commands.
+        * `excellentshop.virtual.command.editor` - Access to the **/virtualshop editor** command.
+        * `excellentshop.virtual.command.open` - Access to the **/virtualshop open** command.
+        * `excellentshop.virtual.command.open.others` - Access to the **/virtualshop open** command on other players. 
 
 # Chest Shop
-* `excellentshop.chestshop` - Full access to Chest Shop module
-    * `excellentshop.chestshop.cmd` - Access to all module commands.
-        * `excellentshop.chestshop.cmd.list` - Access to /chestshop list command.
-        * `excellentshop.chestshop.cmd.search` - Access to /chestshop search command. 
+* `excellentshop.chestshop` - Full access to Chest Shop module.
+    * `excellentshop.chestshop.command` - Access to all the Chest Shop commands.
+        * `excellentshop.chestshop.command.list` - Access to the **/chestshop list** command.
+        * `excellentshop.chestshop.command.search` - Access to the **/chestshop search** command. 
     * `excellentshop.chestshop.teleport` - Allows to teleport to your own shops.
     * `excellentshop.chestshop.teleport.others` - Allows to teleport to other player shops.
     * `excellentshop.chestshop.create` - Allows to create chest shops.
@@ -18,11 +30,10 @@
     * `excellentshop.chestshop.type.*` - Allows to create any type shops.
         * `excellentshop.chestshop.type.player` - Allows to create player shops.
         * `excellentshop.chestshop.type.admin` - Allows to create admin shops.
-    * `excellentshop.chestshop.editor.type` - Allows to change shop type in editor.
-    * `excellentshop.chestshop.editor.product.currency` - Allows to change currency of a shop product.
-    * `excellentshop.chestshop.editor.product.price` - Allows all price operations of a shop product.
-        * `excellentshop.chestshop.editor.product.price.randomizer` - Allows to set up a price randomizer for a shop product.
-        * `excellentshop.chestshop.editor.product.price.negative` - Allows to set a negative price for a shop product.
+    * `excellentshop.chestshop.price.*` - Allows all price operations of a shop product.
+        * `excellentshop.chestshop.price.flat` - Allows to use Flat produce price.
+        * `excellentshop.chestshop.price.float` - Allows to use Float produce price.
+        * `excellentshop.chestshop.price.dynamic` - Allows to use Dynamic produce price.
 
 # Auction
 * `excellentshop.auction` - Access to all the Auction functions.
