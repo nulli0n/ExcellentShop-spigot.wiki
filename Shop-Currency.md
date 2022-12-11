@@ -10,6 +10,7 @@ A list of plugins/currencies available to be used as a Shop Currency:
 * `Vault` - With a compatible Economy plugin allows to use it as a currency.
 * `PlayerPoints` - Uses points from the PlayerPoints plugin.
 * `GamePoints` - Uses points from the GamePoints plugin.
+* `GemsEconomy` - Use currences from the GemsEconomy plugin.
 
 # Custom Item Currency
 Item currency config files are located in the `/currency/custom_item/` folder. Here you can create as many item currencies as you want.  
