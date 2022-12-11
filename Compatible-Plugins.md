@@ -3,7 +3,7 @@ List of currency plugins supported by ExcellentShop to use in your shops and auc
 * `Vault` - With a compatible Economy plugin allows to use it as a currency.
 * `PlayerPoints` - Uses points from the [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) plugin.
 * `GamePoints` - Uses points from the [GamePoints](https://www.spigotmc.org/resources/84121/) plugin.
-* `GemsEconomy` - Use currences from the [GemsEconomy](https://www.spigotmc.org/resources/95658/) plugin.
+* `GemsEconomy` - Use currencies from the [GemsEconomy](https://www.spigotmc.org/resources/95658/) plugin.
 
 # ChestShop
 
