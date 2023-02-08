@@ -10,6 +10,7 @@ The main module command name can be changed in the `/modules/virtual_shop/settin
 * `/shop open [shop] [player]` - Opens (specified) shop (for specified player).
 * `/shop editor` - Opens in-game editor for Virtual Shop.
 * `/shop reload` - Reload the Virtual Shop module.
+* `/sellgui` - Opens Sell GUI. (Command alias configurable)
 
 # Chest Shop
 The main module command name can be changed in the `/modules/chest_shop/settings.yml`. By default it's `chestshop` or `cs`.
