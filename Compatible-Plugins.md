@@ -4,6 +4,7 @@ List of currency plugins supported by ExcellentShop to use in your shops and auc
 * `PlayerPoints` - Use points from the [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) plugin.
 * `GamePoints` - Use points from the [GamePoints](https://www.spigotmc.org/resources/84121/) plugin.
 * `GemsEconomy` - Use currencies from the [GemsEconomy](https://www.spigotmc.org/resources/95658/) plugin.
+* `EliteMobs` - Use coins from the [EliteMobs](https://www.spigotmc.org/resources/40090/) plugin.
 
 # Virtual Shop
 
