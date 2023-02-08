@@ -8,7 +8,8 @@ List of currency plugins supported by ExcellentShop to use in your shops and auc
 # Virtual Shop
 
 ## Citizens
-You can assign your Virtual Shop to be opened when clicking on NPCs. This can be done using the in-game editor: `/shop editor`.  
+You can assign your Virtual Shop to be opened when clicking on NPCs.  
+This can be done using the in-game editor: `/shop editor`.  
 Also, you can add a [Trait](https://github.com/nulli0n/ExcellentShop-spigot/wiki/Citizens-Traits) for the Virtual Shop main menu.
 
 # Chest Shop
