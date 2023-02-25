@@ -19,8 +19,8 @@
         * `excellentshop.virtual.command.sellmenu` - Access to the **Sell Menu** commands.
 
 # Chest Shop
-* `excellentshop.chestshop` - Full access to Chest Shop module.
-    * `excellentshop.chestshop.command` - Access to all the Chest Shop commands.
+* `excellentshop.chestshop.*` - Full access to Chest Shop module.
+    * `excellentshop.chestshop.command.*` - Access to all the Chest Shop commands.
         * `excellentshop.chestshop.command.list` - Access to the **/chestshop list** command.
         * `excellentshop.chestshop.command.search` - Access to the **/chestshop search** command. 
     * `excellentshop.chestshop.teleport` - Allows to teleport to your own shops.
