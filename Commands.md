@@ -5,12 +5,14 @@
 * `/excellentshop reload` - Reload the plugin and all modules.
 
 # Virtual Shop
-The main module command name can be changed in the `/modules/virtual_shop/settings.yml`. By default it's `virtualshop`, or `shop`.
+The main module command name can be changed in the `/modules/virtual_shop/settings.yml`. By default it's `virtualshop`, or `vshop`.
 
-* `/shop open [shop] [player]` - Opens (specified) shop (for specified player).
-* `/shop editor` - Opens in-game editor for Virtual Shop.
-* `/shop reload` - Reload the Virtual Shop module.
+* `/vshop open <shop> [player]` - Opens specified shop (for specified player).
+* `/vshop menu <player>` - Opens main shop menu for specified player.
+* `/vshop editor` - Opens in-game editor for Virtual Shop.
+* `/vshop reload` - Reload the Virtual Shop module.
 * `/sellgui` - Opens Sell GUI. (Command alias configurable)
+* `/shop [shop]` - Quick access to the main menu or specified shop. (Command alias configurable)
 
 # Chest Shop
 The main module command name can be changed in the `/modules/chest_shop/settings.yml`. By default it's `chestshop` or `cs`.
