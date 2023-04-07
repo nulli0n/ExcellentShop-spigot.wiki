@@ -15,7 +15,6 @@
     * `excellentshop.virtual.command` - Access to all the Virtual Shop commands.
         * `excellentshop.virtual.command.editor` - Access to the **/virtualshop editor** command.
         * `excellentshop.virtual.command.open` - Access to the **/virtualshop open** command.
-        * `excellentshop.virtual.command.open.others` - Access to the **/virtualshop open** command on other players. 
         * `excellentshop.virtual.command.sellmenu` - Access to the **Sell Menu** commands.
 
 # Chest Shop
