@@ -8,7 +8,7 @@
     * `excellentshop.command.reload` - Acess to the **/excellentshop reload**.
 
 # Virtual Shop
-* `excellentshop.virtual` - Full access to the Virtual Shop module
+* `excellentshop.virtual.*` - Full access to the Virtual Shop module
     * `excellentshop.virtual.shop.*` - Access to all Virtual Shops.
         * `excellentshop.virtual.shop.[shopId]` - Access to specified Virtual Shop.
     * `excellentshop.virtual.command` - Access to all the Virtual Shop commands.
