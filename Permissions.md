@@ -11,7 +11,7 @@
 * `excellentshop.virtual.*` - Full access to the Virtual Shop module
     * `excellentshop.virtual.shop.*` - Access to all Virtual Shops.
         * `excellentshop.virtual.shop.[shopId]` - Access to specified Virtual Shop.
-    * `excellentshop.virtual.command` - Access to all the Virtual Shop commands.
+    * `excellentshop.virtual.command.*` - Access to all the Virtual Shop commands.
         * `excellentshop.virtual.command.editor` - Access to the **/virtualshop editor** command.
         * `excellentshop.virtual.command.open` - Access to the **/virtualshop open** command.
         * `excellentshop.virtual.command.menu` - Access to the **/virtualshop menu** command.
