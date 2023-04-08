@@ -51,4 +51,4 @@ Plugin | Description
 # ❌ Incompatible/Unsupported Plugins
 Plugin | State | Reason
 -- | -- | --
-- | 🔴 - | -
+N/A | 🔴 | 
