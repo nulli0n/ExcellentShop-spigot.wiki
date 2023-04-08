@@ -1,10 +1,10 @@
 **[]** - Optional, **<>** - Required
 
-# Main Plugin
+# 🛠 Main Plugin
 * `/excellentshop [help]` - List of all plugin commands.
 * `/excellentshop reload` - Reload the plugin and all modules.
 
-# Virtual Shop
+# 🛒 Virtual Shop
 The main module command name can be changed in the `/modules/virtual_shop/settings.yml`. By default it's `virtualshop`, or `vshop`.
 
 * `/vshop open <shop> [player]` - Opens specified shop (for specified player).
@@ -14,7 +14,7 @@ The main module command name can be changed in the `/modules/virtual_shop/settin
 * `/sellgui` - Opens Sell GUI. (Command alias configurable)
 * `/shop [shop]` - Quick access to the main menu or specified shop. (Command alias configurable)
 
-# Chest Shop
+# 📦 Chest Shop
 The main module command name can be changed in the `/modules/chest_shop/settings.yml`. By default it's `chestshop` or `cs`.
 
 * `/chestshop create` - Creates shop in the chest you're looking at.
@@ -23,7 +23,7 @@ The main module command name can be changed in the `/modules/chest_shop/settings
 * `/chestshop search [material]` - Search for shops with products of specified material.
 * `/chestshop reload` - Reload the Chest Shop module.
 
-# Auction
+# ⚖ Auction
 The main module command name can be changed in the `/modules/auction/settings.yml`. By default it's `auction`, `auc`, or `ah`.
 
 * `/auction [help]` - Display a list of all Auction commands.
