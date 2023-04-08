@@ -21,7 +21,7 @@ This is **TOTAL** amount of the product to sale/purchase in a shop for **ALL** p
 To make things clear, it's like '**Personal Player Limit**'. So, like in **Global Stock**, you set amount of product sales/purchases and refresh interval. The only difference is this is individual for each player and it **CAN NOT** be restocked by selling/purchasing this product back like in **Global Stock** (see Note #2 above).
 
 <blockquote>
-<b>👀 Example:</b> You set 10 <b>Purchases</b> limit, `20`<b>Sales</b> limit with 1 day <b>Cooldown</b>. Now, every time a player purchases/sells this product, the corresponding product stock amount will be changed <b>FOR THIS PLAYER ONLY</b> (but it will also affect the Global Stock if present) depends on amount a player sold/purchased, and the product restock timer will start. If there is 0 product left for sale/purchase, player will be unable to sell/purchase it until it's restocked.
+<b>👀 Example:</b> You set 10 <b>Purchases</b> limit, 20 <b>Sales</b> limit with 1 day <b>Cooldown</b>. Now, every time a player purchases/sells this product, the corresponding product stock amount will be changed <b>FOR THIS PLAYER ONLY</b> (but it will also affect the Global Stock if present) depends on amount a player sold/purchased, and the product restock timer will start. If there is 0 product left for sale/purchase, player will be unable to sell/purchase it until it's restocked.
 </blockquote>
 
 **Note:** There is no reason to set **Player Stock** values greater than **Global Stock** values, because, as said above, Global Stock has priority over the Player Stock. In simple words, player can not purchase/sell more products, than Global Stock has.
