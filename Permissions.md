@@ -1,4 +1,4 @@
-# Plugin
+# 🛠 Plugin
 * `excellentshop.*` - Access to all the plugin functions and modules.
     * `excellentshop.command` - Acess to all the main plugin commands.
     * `excellentshop.command.currency` - Acess to the **/excellentshop currency** command (without sub-commands).
@@ -7,7 +7,7 @@
         * `excellentshop.command.currency.create` - Acess to the **/excellentshop currency create**.
     * `excellentshop.command.reload` - Acess to the **/excellentshop reload**.
 
-# Virtual Shop
+# 🛒 Virtual Shop
 * `excellentshop.virtual.*` - Full access to the Virtual Shop module
     * `excellentshop.virtual.shop.*` - Access to all Virtual Shops.
         * `excellentshop.virtual.shop.[shopId]` - Access to specified Virtual Shop.
@@ -21,7 +21,7 @@
         * `excellentshop.virtual.bypass.worlds` - Allows to use shops in any world.
         * `excellentshop.virtual.bypass.gamemode` - Allows to use shops in any gamemode.
 
-# Chest Shop
+# 📦 Chest Shop
 * `excellentshop.chestshop.*` - Full access to Chest Shop module.
     * `excellentshop.chestshop.command.*` - Access to all the Chest Shop commands.
         * `excellentshop.chestshop.command.list` - Access to the **/chestshop list** command.
@@ -39,7 +39,7 @@
         * `excellentshop.chestshop.price.float` - Allows to use Float produce price.
         * `excellentshop.chestshop.price.dynamic` - Allows to use Dynamic produce price.
 
-# Auction
+# ⚖ Auction
 * `excellentshop.auction` - Access to all the Auction functions.
 * `excellentshop.auction.listing.remove.others` - Allows to remove other player's listings.
 * `excellentshop.auction.command` - Access to all the Auction commands.
