@@ -1,5 +1,21 @@
-Welcome to the ExcellentShop wiki!
+<div align="center">
+    <h1>Welcome to the ExcellentShop wiki!</h1>
+<p>
+Before starting, make sure to check out the <a href="https://github.com/nulli0n/NexEngine-spigot/wiki">Engine Wiki</a>. It will really help you when working with configs.
+</p>
 
-First of all, make sure to check the [Engine Wiki](https://github.com/nulli0n/NexEngine-spigot/wiki). It will really help you when working with configs.
+<p>
+Take a look at <b>Navigation Menu</b> on the right side to browse wiki pages.
+</p>
 
-This wiki should help you in plugin configuration and troubleshooting.
+<br>
+
+<p>
+<h3><a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/Getting-Started">Getting Started</a> • <a href="https://www.spigotmc.org/resources/50696/">SpigotMC</a> • <a href="https://ko-fi.com/nightexpress">Donate</a></h3>
+</p>
+
+<!--<p>
+Having issues? Make sure to check out the <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/FAQ-&-Known-Issues">FAQ</a> first.
+</p>-->
+</div>
+<br>
