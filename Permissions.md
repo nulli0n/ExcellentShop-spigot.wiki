@@ -1,11 +1,11 @@
 # 🛠 Plugin
 * `excellentshop.*` - Access to all the plugin functions and modules.
-    * `excellentshop.command` - Acess to all the main plugin commands.
-    * `excellentshop.command.currency` - Acess to the **/excellentshop currency** command (without sub-commands).
-        * `excellentshop.command.currency.give` - Acess to the **/excellentshop currency give**.
-        * `excellentshop.command.currency.take` - Acess to the **/excellentshop currency take**.
-        * `excellentshop.command.currency.create` - Acess to the **/excellentshop currency create**.
-    * `excellentshop.command.reload` - Acess to the **/excellentshop reload**.
+    * `excellentshop.command` - Access to all the main plugin commands.
+    * `excellentshop.command.currency` - Access to the **/excellentshop currency** command (without sub-commands).
+        * `excellentshop.command.currency.give` - Access to the **/excellentshop currency give**.
+        * `excellentshop.command.currency.take` - Access to the **/excellentshop currency take**.
+        * `excellentshop.command.currency.create` - Access to the **/excellentshop currency create**.
+    * `excellentshop.command.reload` - Access to the **/excellentshop reload**.
 
 # 🛒 Virtual Shop
 * `excellentshop.virtual.*` - Full access to the Virtual Shop module
