@@ -1,7 +1,7 @@
 P.S. A better tutorial will be added soon!
 
 # Virtual Shop
-1. Type `/shop editor`. An Editor GUI will popup.
+1. Type `/vshop editor`. An Editor GUI will popup.
 2. Click on `New Shop` button.
 3. Type unique shop identifier.
 4. Shop is created. Now you have to add products and change the shop GUI design using the Editor.
