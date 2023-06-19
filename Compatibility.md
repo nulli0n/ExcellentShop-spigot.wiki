@@ -43,7 +43,8 @@ There are a few integrations with other plugins available to improve your experi
 Plugin | Description
 -- | --
 [Vault](https://www.spigotmc.org/resources/34315/) | Allows you to use your economy plugin as a currency provider.
-[GamePoints](https://www.spigotmc.org/resources/84121/) | Allows you to use it as a currency provider.
+[GamePoints](https://www.spigotmc.org/resources/84121/) | Allows you to use it as a currency provider. (Version 1.3.7)
+[CoinsEngine](https://www.spigotmc.org/resources/84121/) | Allows you to use it as a currency provider. ⭐ **Recommended**
 [PlayerPoints](https://www.spigotmc.org/resources/80745/) | Allows you to use it as a currency provider.
 [EliteMobs](https://www.spigotmc.org/resources/40090/) | Allows you to use it as a currency provider.
 [Lands](https://www.spigotmc.org/resources/53313/) | Allows you to use it as a **Claim Plugin** to restrict Chest Shop creation out of your own claims.
