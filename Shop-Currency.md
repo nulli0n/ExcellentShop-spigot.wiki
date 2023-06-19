@@ -9,6 +9,8 @@ A list of built-in currencies available:
 * `Exp` - Currency that uses player's exp points.
 * `Item` - Currency that uses custom items (you can create your own for sure).
 
+⭐ **Recommended Plugin:** [CoinsEngine](https://www.spigotmc.org/resources/84121/)
+
 Check out the [Compatibility](https://github.com/nulli0n/ExcellentShop-spigot/wiki/Compatibility) page for a list of supported currency plugins!
 
 # 🪙 Custom Item Currency
