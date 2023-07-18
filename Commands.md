@@ -19,6 +19,8 @@ The main module command name can be changed in the `/modules/chest_shop/settings
 
 * `/chestshop create` - Creates shop in the chest you're looking at.
 * `/chestshop remove` - Removes shop from the chest you're looking at.
+* `/chestshop open` - Open inventory of the target shop.
+* `/chestshop bank [player]` - Open [player's] bank.
 * `/chestshop list [player]` - Opens menu with your own or other player's shops.
 * `/chestshop search [material]` - Search for shops with products of specified material.
 * `/chestshop reload` - Reload the Chest Shop module.
