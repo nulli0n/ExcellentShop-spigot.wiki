@@ -12,6 +12,7 @@ The main module command name can be changed in the `/modules/virtual_shop/settin
 * `/vshop editor` - Opens in-game editor for Virtual Shop.
 * `/vshop reload` - Reload the Virtual Shop module.
 * `/sellgui` - Opens Sell GUI. (Command alias configurable)
+* `/sellall` - Quickly sell inventory. (Command alias configurable)
 * `/shop [shop]` - Quick access to the main menu or specified shop. (Command alias configurable)
 
 # 📦 Chest Shop
