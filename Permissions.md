@@ -26,7 +26,7 @@
 * `excellentshop.chestshop.*` - Full access to Chest Shop module.
     * `excellentshop.chestshop.command.*` - Access to all the Chest Shop commands.
         * `excellentshop.chestshop.command.list` - Access to the **/chestshop list** command.
-        * `excellentshop.chestshop.command.search` - Access to the **/chestshop search** command. 
+        * `excellentshop.chestshop.command.browse` - Access to the **/chestshop browse** command. 
         * `excellentshop.chestshop.command.open` - Access to the **/chestshop open** command. 
         * `excellentshop.chestshop.command.bank` - Access to the **/chestshop bank** command. 
         * `excellentshop.chestshop.command.bank.others` - Access to the **/chestshop bank** command on other players. 
