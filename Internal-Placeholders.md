@@ -21,6 +21,9 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%shop_view_size%` - Displays shop menu size.
 * `%shop_view_title%` - Displays shop menu title.
 * `%shop_npc_ids%` - Displays ids of the Citizens NPC attached to this shop.
+* `%shop_next_rotation_in%` - Displays amount of time until next rotation.
+* `%shop_rotation_type%` - Displays shop rotation type.
+* `%shop_rotation_interval%` - Displays shop rotation interval (for INTERVAL type only).
 
 **Chest Shop Placeholders:**
 * `%shop_owner%` - Displays player name of the shop owner.
