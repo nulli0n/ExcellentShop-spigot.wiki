@@ -19,7 +19,7 @@ Server Version | Compatibility | Info
 1.19.4 | 🟢 Best | Will produce best results.
 1.19.3 | 🔴 No | Use 1.19.4
 1.19.2 | 🔴 No | Use 1.19.4
-1.18.2 | 🟢 Good | -
+1.18.2 | 🟡 Decent | Some features may be unavailable.
 1.17.1 | 🔴 No | Dropped. Upgrade to 1.18+
 
 <blockquote>
