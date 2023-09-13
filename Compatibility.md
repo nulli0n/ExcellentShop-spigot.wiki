@@ -47,6 +47,7 @@ Plugin | Description
 [CoinsEngine](https://www.spigotmc.org/resources/84121/) | Allows you to use it as a currency provider. ⭐ **Recommended**
 [PlayerPoints](https://www.spigotmc.org/resources/80745/) | Allows you to use it as a currency provider.
 [EliteMobs](https://www.spigotmc.org/resources/40090/) | Allows you to use it as a currency provider.
+[UltraEconomy](https://www.spigotmc.org/resources/83374/) | Allows you to use it as a currency provider.
 [Lands](https://www.spigotmc.org/resources/53313/) | Allows you to use it as a **Claim Plugin** to restrict Chest Shop creation out of your own claims.
 [WorldGuard](https://dev.bukkit.org/projects/worldguard) | Allows you to use it as a **Claim Plugin** to restrict Chest Shop creation out of your own claims. Also provides extra flag for regions `chest-shop-creation`.
 [GriefPrevention](https://www.spigotmc.org/resources/1884/) | Allows you to use it as a **Claim Plugin** to restrict Chest Shop creation out of your own claims.
