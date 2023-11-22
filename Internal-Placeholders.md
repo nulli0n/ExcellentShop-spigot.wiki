@@ -32,6 +32,8 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%shop_location_z%` - Displays value of the Z coordinate of the shop location.
 * `%shop_location_world%` - Displays world name of the shop location.
 * `%shop_is_admin%` - Displays if shop is an admin shop.
+* `%shop_product_price_buy_[slot]%` - Buy price for #N product in shop.
+* `%shop_product_price_sell_[slot]%` - Sell price for #N product in shop.
 
 **Product Global Placeholders:**
 * `%product_price_type%` - Displays product price type.
