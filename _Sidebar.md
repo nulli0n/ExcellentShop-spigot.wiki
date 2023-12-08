@@ -15,4 +15,5 @@
 <li>🏷 <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/Product-Price-Features">Price Features</a></li>
 <li>📥 <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/Product-Stock-Feature">Stock Feature</a></li>
 <li>📗 <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
+<li>🧰 <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/Developer-API">Developer API</a></li>
 </ul>
