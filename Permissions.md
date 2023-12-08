@@ -42,6 +42,8 @@
         * `excellentshop.chestshop.price.flat` - Allows to use Flat produce price.
         * `excellentshop.chestshop.price.float` - Allows to use Float produce price.
         * `excellentshop.chestshop.price.dynamic` - Allows to use Dynamic produce price.
+    * `excellentshop.chestshop.bypass.*` - Bypasses all ChestShop restrictions.
+        * `excellentshop.chestshop.bypass.creation.claims` - Allows to create shops outside of your claims.
 
 # ⚖ Auction
 * `excellentshop.auction` - Access to all the Auction functions.
