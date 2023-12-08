@@ -49,6 +49,14 @@ This method does not includes products that can not be bought or sold by given p
 
 # 📦 Chest Shop
 
+### ChestShopCreateEvent
+
+Called when player is about to create a new chest shop. **Cancellable**.
+
+### ChestShopRemoveEvent
+
+Called when player is about to remove a chest shop. **Cancellable**.
+
 ### Get module instance:
 ```java
 ChestShopModule module = ShopAPI.getChestShop()
