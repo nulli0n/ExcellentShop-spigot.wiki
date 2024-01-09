@@ -15,12 +15,10 @@ To run **ExcellentShop**, you must have at least **Java 17** installed. For supp
 
 Server Version | Compatibility | Info
 -- | -- | --
-1.20.2 | 🟢 Best | Native. Will produce best results.
-1.19.4 | 🟢 Best | Will produce best results.
-1.19.3 | 🔴 No | Use 1.19.4
-1.19.2 | 🔴 No | Use 1.19.4
-1.18.2 | 🟡 Decent | Some features may be unavailable.
-1.17.1 | 🔴 No | Dropped. Upgrade to 1.18+
+1.20.X | 🟢 Best | Native. Will produce best results.
+1.19.X | 🟢 Good | -
+1.18.X | 🟡 Decent | Some features may be unavailable.
+1.17.X | 🔴 No | Upgrade to 1.18+
 
 <blockquote>
 ⚠ <b>Disclaimer:</b> There are no guarantees for the plugin features to work for clients connected from lower versions using ViaBackwards/ViaRewind and similar plugins.
