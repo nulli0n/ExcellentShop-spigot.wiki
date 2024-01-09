@@ -35,6 +35,7 @@
     * `excellentshop.chestshop.create` - Allows to create chest shops.
     * `excellentshop.chestshop.remove` - Allows to remove your own shops.
     * `excellentshop.chestshop.remove.others` - Allows to remove other player shops.
+    * `excellentshop.chestshop.edit.others` - Allows to edit other player shops.
     * `excellentshop.chestshop.type.*` - Allows to create any type shops.
         * `excellentshop.chestshop.type.player` - Allows to create player shops.
         * `excellentshop.chestshop.type.admin` - Allows to create admin shops.
