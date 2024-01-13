@@ -2,7 +2,7 @@
 
 ### ShopTransactionEvent
 
-Called when player is about to purchase or sell an item in a shop.
+Called when player purchases or sells an item in a shop.
 
 The event is **not** cancellable, however you can cancel the transaction itself (make sure to send custom error message):
 ```java
