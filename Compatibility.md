@@ -45,6 +45,8 @@ Plugin | Description
 [PlayerPoints](https://www.spigotmc.org/resources/80745/) | Allows you to use it as a currency provider.
 [EliteMobs](https://www.spigotmc.org/resources/40090/) | Allows you to use it as a currency provider.
 [UltraEconomy](https://www.spigotmc.org/resources/83374/) | Allows you to use it as a currency provider.
+[BeastTokens](https://www.spigotmc.org/resources/20806/) | Allows you to use it as a currency provider.
+[VotingPlugin](https://www.spigotmc.org/resources/15358/) | Allows you to use it as a currency provider.
 [Oraxen](https://www.spigotmc.org/resources/72448/) | Use custom items in shops!
 [ItemsAdder](https://www.spigotmc.org/resources/73355/) | Use custom items in shops!
 [Lands](https://www.spigotmc.org/resources/53313/) | Allows you to use it as a **Claim Plugin** to restrict Chest Shop creation out of your own claims.
