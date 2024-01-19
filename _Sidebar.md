@@ -9,6 +9,11 @@
 <li>🔨 <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/Shop-Creation">Shop Creation</a></li>
 </ul>
 
+<h2>🧩 Integrations</h2>
+<ul>
+<li>🔖 <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/PlaceholderAPI">PlaceholderAPI</a></li>
+</ul>
+
 <h2>📚 Other</h2>
 <ul>
 <li>🪙 <a href="https://github.com/nulli0n/ExcellentShop-spigot/wiki/Shop-Currency">Shop Currency</a></li>
