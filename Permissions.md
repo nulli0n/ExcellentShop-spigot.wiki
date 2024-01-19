@@ -17,6 +17,7 @@
         * `excellentshop.virtual.command.menu` - Access to the **/virtualshop menu** command.
         * `excellentshop.virtual.command.sellmenu` - Access to the **Sell Menu** command(s).
         * `excellentshop.virtual.command.sellall` - Access to the **Sell All** command(s).
+        * `excellentshop.virtual.command.sellhand` - Access to the **Sell Hand** command(s).
         * `excellentshop.virtual.command.shop` - Access to the **Shop Shortcuts** commands.
     * `excellentshop.virtual.bypass.*` - Bypasses all Virtual Shop restrictions.
         * `excellentshop.virtual.bypass.worlds` - Allows to use shops in any world.
